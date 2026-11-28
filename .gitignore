@@ -1,0 +1,16 @@
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Large raw datasets & local working files (keep repo lightweight)
+*.csv
+*.pbix
+*.xlsm
+*.xlsx
+Profilling Report.html
+
+# Python & OS artifacts
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+desktop.ini
